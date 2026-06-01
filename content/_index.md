@@ -1,5 +1,5 @@
 ---
-title: Josh's Technical Game Designer Portfolio
+title: Josh McCamley's Technical Game Designer Portfolio
 template: hugo-landing
 
 sections:
